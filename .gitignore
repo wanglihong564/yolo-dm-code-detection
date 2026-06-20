@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local runtime config
+.venv/
+venv/
+env/
+.ultralytics/
+.matplotlib/
+Ultralytics/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated datasets, private photos, model weights, and run outputs
+datasets/
+real_images/
+runs/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+
+# Generated demo/debug files
+dm_demo_*.jpg
+*_candidate_*.jpg
+
+# Broken/local generated presentation artifacts
+docs/YOLO_DM码识别定位系统_答辩汇报.pptx
+docs/create_defense_ppt.js
+docs/create_defense_ppt.py
