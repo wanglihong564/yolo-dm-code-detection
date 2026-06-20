@@ -11,8 +11,6 @@ GITHUB_UPLOAD.md
 scripts/
 samples/
 models/best.pt
-docs/presenton_prompt_and_attachments.md
-docs/答辩讲稿提纲.md
 ```
 
 ## 不建议上传的内容
@@ -25,6 +23,7 @@ datasets/
 real_images/
 runs/
 outputs/
+docs/
 *.pt
 *.pth
 *.onnx
@@ -55,7 +54,7 @@ models/best.pt
 
 `real_images/` 是真实手机拍摄图片，可能包含环境、桌面、手机屏幕等隐私信息，不建议上传公开仓库。
 
-如果需要展示真实效果，建议只放经过裁剪或打码的少量示例图，或者放在答辩 PPT 中。
+如果需要展示真实效果，建议只放经过裁剪或打码的少量示例图。
 
 ## 初始化 Git 仓库
 
@@ -63,7 +62,7 @@ models/best.pt
 
 ```powershell
 git init
-git add README.md requirements.txt .gitignore .gitattributes GITHUB_UPLOAD.md scripts samples models/best.pt docs/presenton_prompt_and_attachments.md docs/答辩讲稿提纲.md
+git add README.md requirements.txt .gitignore .gitattributes GITHUB_UPLOAD.md scripts samples models/best.pt
 git commit -m "Initial YOLO Data Matrix demo project"
 ```
 

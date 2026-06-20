@@ -33,9 +33,7 @@
 │  └─ *.png                      # 小体积测试样例
 ├─ models/
 │  └─ best.pt                    # 已训练 YOLO 模型
-└─ docs/
-   ├─ presenton_prompt_and_attachments.md
-   └─ 答辩讲稿提纲.md
+└─ scripts/
 ```
 
 以下目录和文件默认不上传 GitHub，会由脚本或训练过程生成：
@@ -260,11 +258,6 @@ CPU 训练可以降低参数：
 - `runs/`
 - `outputs/`
 - 除 `models/best.pt` 外的其它 `*.pt`
+- `docs/` 中的个人答辩材料
 
 仓库已经包含一个最终演示模型：`models/best.pt`。训练过程中产生的其它权重和运行目录仍不建议提交。
-
-## 答辩材料
-
-`docs/presenton_prompt_and_attachments.md` 里包含 Presenton 生成 PPT 的 prompt 和推荐附件。
-
-`docs/答辩讲稿提纲.md` 是答辩时可参考的讲稿。
