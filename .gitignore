@@ -31,6 +31,8 @@ outputs/
 *.onnx
 *.engine
 *.torchscript
+!models/
+!models/best.pt
 
 # Generated demo/debug files
 dm_demo_*.jpg

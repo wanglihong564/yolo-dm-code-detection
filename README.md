@@ -13,6 +13,7 @@
 - 支持生成合成 DM 码数据集。
 - 支持用真实手机拍摄图片自动生成 YOLO 标签。
 - 支持 CUDA 显卡训练，训练完成模型保存为 `runs/dm/train/weights/best.pt`。
+- 仓库内开源了一个已训练模型：`models/best.pt`。
 
 ## 目录结构
 
@@ -30,6 +31,8 @@
 │  └─ verify_demo_pipeline.py    # 图片离线验证脚本
 ├─ samples/
 │  └─ *.png                      # 小体积测试样例
+├─ models/
+│  └─ best.pt                    # 已训练 YOLO 模型
 └─ docs/
    ├─ presenton_prompt_and_attachments.md
    └─ 答辩讲稿提纲.md
@@ -45,6 +48,8 @@ runs/
 outputs/
 *.pt
 ```
+
+例外：`models/best.pt` 是已经开源的演示模型，会随仓库提交。
 
 ## 安装环境
 
@@ -136,7 +141,11 @@ datasets/dm_real/
 runs/dm/train/weights/best.pt
 ```
 
-如果你的模型保存在其它目录，请手动复制到该路径，或运行 Demo 时通过 `--model` 指定。
+如果你的模型保存在其它目录，请手动复制到该路径，或运行 Demo 时通过 `--model` 指定。仓库已经提供了训练好的模型，也可以直接使用：
+
+```text
+models/best.pt
+```
 
 ## 运行 Demo
 
@@ -144,6 +153,12 @@ runs/dm/train/weights/best.pt
 
 ```powershell
 .venv\Scripts\python.exe scripts\demo_dm_yolo.py --source 0 --model runs\dm\train\weights\best.pt
+```
+
+如果没有重新训练，也可以直接使用仓库内模型：
+
+```powershell
+.venv\Scripts\python.exe scripts\demo_dm_yolo.py --source 0 --model models\best.pt
 ```
 
 使用方式：
@@ -244,9 +259,9 @@ CPU 训练可以降低参数：
 - `real_images/`
 - `runs/`
 - `outputs/`
-- `*.pt`
+- 除 `models/best.pt` 外的其它 `*.pt`
 
-如果需要分享训练好的 `best.pt`，建议使用 GitHub Releases、网盘或课程平台附件，不建议直接提交到仓库。
+仓库已经包含一个最终演示模型：`models/best.pt`。训练过程中产生的其它权重和运行目录仍不建议提交。
 
 ## 答辩材料
 

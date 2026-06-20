@@ -10,6 +10,7 @@ requirements.txt
 GITHUB_UPLOAD.md
 scripts/
 samples/
+models/best.pt
 docs/presenton_prompt_and_attachments.md
 docs/答辩讲稿提纲.md
 ```
@@ -30,18 +31,25 @@ outputs/
 *.engine
 ```
 
+例外：`models/best.pt` 是本项目开源的最终演示模型，可以提交到仓库。
+
 ## 模型文件怎么处理
 
-训练好的模型在：
+训练好的模型原始输出在：
 
 ```text
 runs/dm/train/weights/best.pt
 ```
 
-这个文件不建议直接提交到 GitHub 仓库。如果老师或同学需要复现，有两种方式：
+仓库中开源副本放在：
 
-1. 按 README 重新生成数据并训练。
-2. 把 `best.pt` 上传到 GitHub Releases、网盘或课程平台附件，在 README 中补充下载链接。
+```text
+models/best.pt
+```
+
+如果后续重新训练模型，请把新的 `best.pt` 复制到 `models/best.pt` 后再提交。训练过程中的其它权重、日志和运行目录不建议提交。
+
+如果模型变得很大，再考虑使用 GitHub Releases、网盘或课程平台附件。
 
 ## 真实图片怎么处理
 
@@ -55,7 +63,7 @@ runs/dm/train/weights/best.pt
 
 ```powershell
 git init
-git add README.md requirements.txt .gitignore .gitattributes GITHUB_UPLOAD.md scripts samples docs/presenton_prompt_and_attachments.md docs/答辩讲稿提纲.md
+git add README.md requirements.txt .gitignore .gitattributes GITHUB_UPLOAD.md scripts samples models/best.pt docs/presenton_prompt_and_attachments.md docs/答辩讲稿提纲.md
 git commit -m "Initial YOLO Data Matrix demo project"
 ```
 
@@ -84,5 +92,5 @@ datasets/
 real_images/
 runs/
 outputs/
-*.pt
+除 models/best.pt 外的其它 *.pt
 ```
