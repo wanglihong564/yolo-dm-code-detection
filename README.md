@@ -247,17 +247,3 @@ CPU 训练可以降低参数：
 ```powershell
 .venv\Scripts\python.exe scripts\train_dm_yolo.py --data datasets\dm_synth\data.yaml --model yolo11n.pt --epochs 20 --imgsz 416 --batch 8 --device cpu
 ```
-
-## GitHub 上传说明
-
-仓库默认只上传源码、样例、文档和配置。不要上传以下内容：
-
-- `.venv/`
-- `datasets/`
-- `real_images/`
-- `runs/`
-- `outputs/`
-- 除 `models/best.pt` 外的其它 `*.pt`
-- `docs/` 中的个人答辩材料
-
-仓库已经包含一个最终演示模型：`models/best.pt`。训练过程中产生的其它权重和运行目录仍不建议提交。
